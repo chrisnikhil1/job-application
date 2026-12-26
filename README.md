@@ -1,5 +1,3 @@
-# job-application
-A full-stack Job Application Form built with HTML, CSS, JavaScript, Node.js, Express, and MongoDB, featuring client-side validation and REST API database storage.
 # Job Application Portal
 
 A full-stack web application for collecting and storing candidate job applications locally using Node.js, Express, and MongoDB.
@@ -19,3 +17,9 @@ A full-stack web application for collecting and storing candidate job applicatio
 2. Install dependencies:
    ```bash
    npm install
+   ```
+3. Start the server:
+   ```bash
+   npm start
+   ```
+4. Open `http://localhost:5000` in your browser to submit an application, and `http://localhost:5000/applicants` to view saved entries.
